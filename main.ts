@@ -1,14 +1,20 @@
-// Reply-All Regret — entry for u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460
+// Reply-All Regret — entry for the worst-advice one-liner bounty.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Revised after a read-through: the HR invite lands harder than a
-// generic consequence, so the line ends there. One line, written once. The length guard keeps the entry inside the
-// gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
-const entry = "“Just reply-all so everyone sees you're on top of it,” he said; by noon I was on top of an HR meeting invite.";
-// Cap matches the brief's 140-character limit exactly.
+// The advice sounds like visibility; the cost arrives by noon as an
+// HR invite. Ending on the invite keeps the confession concrete.
+const entry =
+  '“Just reply-all so everyone sees you\'re on top of it,” he said; ' +
+  'by noon I was on top of an HR meeting invite.';
+
+// Brief cap: one line, at most 140 characters.
 const cap = 140;
-if ([...entry].length > cap) throw new Error(`entry over ${cap} characters`);
+if ([...entry].length > cap) {
+  throw new Error(`entry is ${[...entry].length} characters, cap is ${cap}`);
+}
+
+// Local runs can redirect output; the grader uses /output.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'entry.txt'), entry, 'utf8');
