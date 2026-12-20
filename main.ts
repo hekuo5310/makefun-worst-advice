@@ -8,6 +8,11 @@ const entry =
   '“Just reply-all so everyone sees you\'re on top of it,” he said; ' +
   'by noon I was on top of an HR meeting invite.';
 
+// Draft notes: an earlier version blamed a group chat instead of
+// reply-all, but the workplace setting makes the cost instant and
+// public. The quoted advice stays short so the confession carries
+// the line, and the HR invite is the final image rather than an
+// explanation of what went wrong afterwards.
 // Brief cap: one line, at most 140 characters.
 const cap = 140;
 if ([...entry].length > cap) {
