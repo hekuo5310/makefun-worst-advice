@@ -2,7 +2,8 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// One line, written once. The length guard keeps the entry inside the
+// Revised after a read-through: the HR invite lands harder than a
+// generic consequence, so the line ends there. One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = "“Just reply-all so everyone sees you're on top of it,” he said; by noon I was on top of an HR meeting invite.";
 const cap = 140;
